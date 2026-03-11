@@ -1,0 +1,62 @@
+# dependencies
+node_modules/
+functions/node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.expo-shared/
+
+# Firebase
+.firebase/
+functions/lib/
+*.log
+database-debug.log
+firebase-debug.log
+firestore-debug.log
+pubsub-debug.log
+ui-debug.log
+
+# Sensitive Credentials
+google-services.json
+sashan-*.json
+serviceAccountKey*.json
+.env*
+!.env.example
+
+# Backups and local notes
+*.txt
+*.bak
+*.old
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.pem
+
+# typescript
+*.tsbuildinfo

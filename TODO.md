@@ -1,0 +1,4 @@
+- [x] Rename component from DeliveryBoyList to FoodDeliveryBoyList
+- [x] Update header title to "Food Delivery Partners"
+- [ ] Add food-only filter in loadData() function
+- [ ] Optionally update delivery boy filter for food delivery type

@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Ziffy",
+    "slug": "sashan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ziffy-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "com.sabee.ziffy",
+    "splash": {
+      "image": "./assets/ziffy-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF7ED"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ziffy-adaptive-icon.png",
+        "backgroundColor": "#FFF7ED"
+      },
+      "package": "com.sabee.ziffy",
+      "googleServicesFile": "./google-services.json"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ad7896a0-30ee-4d3d-b138-2a7a2b973f6e"
+      },
+      "ziffy": {
+        "appName": "Ziffy",
+        "version": "1.0.0"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFF7ED",
+          "image": "./assets/ziffy-splash.png",
+          "resizeMode": "contain",
+          "duration": 2000
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#F97316"
+        }
+      ]
+    ],
+    "assets": [
+      "./assets/fonts",
+      "./assets/images"
+    ],
+    "owner": "nijamu"
+  }
+}
